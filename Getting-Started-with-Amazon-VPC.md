@@ -18,3 +18,4 @@ Architecture of your VPC
 After you've created the VPC, you can view information about the subnet, the Internet gateway, and the route tables. The VPC that you created has two route tables: 
 — A **main route table** that all VPCs have by default.
 - A **custom route table** that was created by the wizard. The custom route table is associated with your subnet, which means that the routes in that table determine how the traffic for the subnet flows. 
+Obs: If you add a new subnet to your VPC, it uses the main route table by default.
