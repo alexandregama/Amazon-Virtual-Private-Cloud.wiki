@@ -19,3 +19,8 @@ After you've created the VPC, you can view information about the subnet, the Int
 — A **main route table** that all VPCs have by default.
 - A **custom route table** that was created by the wizard. The custom route table is associated with your subnet, which means that the routes in that table determine how the traffic for the subnet flows. 
 Obs: If you add a new subnet to your VPC, it uses the main route table by default.
+
+#### Route Tables
+- The first row in the table is the local route, which enables instances within the VPC to communicate. This route is present in every route table by default, and you can't remove it.
+
+- The second row shows the route that the Amazon VPC wizard added to enable traffic destined for an IP address outside the VPC (0.0.0.0/0) to flow from the subnet to the Internet gateway.
