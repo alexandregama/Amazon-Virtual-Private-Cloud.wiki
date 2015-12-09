@@ -34,3 +34,9 @@ By default, each instance that you launch into a nondefault subnet has a private
 You can enable Internet access for an instance launched into a nondefault subnet by attaching an Internet gateway to its VPC (if its VPC is not a default VPC) and associating an Elastic IP address with the instance.
 
 ![](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/internet-gateway-diagram.png)
+
+#### Accessing a Corporate or Home Network
+
+A VPN connection consists of a virtual private gateway attached to your VPC and a customer gateway located in your data center. A virtual private gateway is the VPN concentrator on the Amazon side of the VPN connection. A customer gateway is a physical device or software appliance on your side of the VPN connection.
+
+![](https://amazingaws.files.wordpress.com/2015/04/vpc_with_vpn.png)
