@@ -24,3 +24,13 @@ Obs: If you add a new subnet to your VPC, it uses the main route table by defaul
 - The first row in the table is the local route, which enables instances within the VPC to communicate. This route is present in every route table by default, and you can't remove it.
 
 - The second row shows the route that the Amazon VPC wizard added to enable traffic destined for an IP address outside the VPC (0.0.0.0/0) to flow from the subnet to the Internet gateway.
+
+#### Step 2: Create a Security Group
+
+- A security group acts as a virtual firewall to control the traffic for its associated instances.
+- To associate a security group with an instance, you specify the security group when you launch the instance
+- Your VPC comes with a default security group
+
+#### Step 3: Launch an Instance into Your VPC
+
+![](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/getting-started-1-diagram.png)
