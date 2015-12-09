@@ -34,3 +34,11 @@ Obs: If you add a new subnet to your VPC, it uses the main route table by defaul
 #### Step 3: Launch an Instance into Your VPC
 
 ![](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/images/getting-started-1-diagram.png)
+
+#### Step 4: Assign an Elastic IP Address to Your Instance
+
+![](http://docs.aws.amazon.com/AmazonVPC/latest/GettingStartedGuide/images/getting-started-3-diagram.png)
+
+- By default, an instance in a nondefault VPC is not assigned a public IP address.
+- In this step, you'll allocate an Elastic IP address to your account, and then associate it with your instance
+- Your instance is now accessible from the Internet.
